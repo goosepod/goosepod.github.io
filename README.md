@@ -16,7 +16,7 @@ The `/naviamp/#downloads` section recommends a platform using local browser info
 network lookup or stored preference. A manual selector and all-platform cards remain available;
 without JavaScript, all download links still work. Windows uses Microsoft Store and macOS uses Mac
 App Store, each with a secondary GitHub option. The iPhone/iPad beta uses TestFlight, with an unsigned
-IPA on GitHub as a secondary option for users who provide their own signing. Linux offers the signed x86_64 Flatpak and direct GitHub downloads, with its current package version stated explicitly. Android offers GitHub APKs and instructions for the closed Google Play Alpha. Store and beta channel versions may differ from GitHub.
+IPA on GitHub as a secondary option for users who provide their own signing. Linux offers the signed x86_64 Flatpak and direct GitHub downloads, with its current package version stated explicitly. Android offers GitHub APKs, a project-hosted F-Droid repository for stable updates, and instructions for the closed Google Play Alpha. Store and beta channel versions may differ from GitHub.
 
 Keep download destinations and package descriptions in `naviamp/index.html`; the recommendation
 reuses those cards. Run the OS detection checks with `node --test tests/downloads.test.mjs`.
