@@ -165,3 +165,37 @@ compatibility pages, Apple CarPlay (beta) to devices and compatibility, Apple TV
 build-from-source only with no published download, and the Android Auto playlists/recent/radio
 changes. Merge only after v2.12.0 is public; Aurral 2.x remains supported by v2.11.3. Local
 links/assets/fragments/unique IDs and whitespace checks pass. No new screenshots are claimed.
+
+## v2.13.0 publication copy
+
+Tracking: application release-preparation issue https://github.com/goosepod/naviamp/issues/787.
+Reviewed all eight Naviamp pages against the v2.13.0 release notes and README on
+`chore/787-release-preparation`; the live pages were byte-identical to `main` `6c14b61`, and the
+latest public release is still v2.12.2 (signed Flatpak `v2.12.2-flatpak.1`). Merge only after
+v2.13.0 is public.
+
+- Connect: rewritten for the 2.13 flow (Settings → Devices → Let another device connect / Connect a
+  device, six-digit code or QR code, sign in with all accounts and optional settings, device status,
+  Play on, Continue on, Forget from either side, Can't connect? / Can't find it? → Address and
+  port, TCP port 42430). Android, Android TV and desktop; 2.13 or later on every device; QR scanning
+  on Android only; not on iPhone, iPad or Apple TV; address-only devices show no live status and
+  forget locally. The v2.6.0/v2.8.0 release links are replaced by the v2.13.0 notes.
+- Landing: Connect card and requirement note; offline card and FAQ (downloaded playlists, offline
+  start with no network or Offline Mode, download or stream permission).
+- Features: Play something new, smart playlist fields and duplication, queue Undo, offline
+  playlists, album playback defaults, sleep timer fade, stream saving when downloads are off,
+  offline start, storage limit with Download what fits, Wi-Fi and mobile-data prefetch depths,
+  fonts, Connect and Tailnet address entry.
+- Compatibility: download row (download or stream permission) and a Connect row.
+- Smart Playlists: searchable grouped fields, guided values, duplication. Appearance: fonts and
+  text sizes.
+- Privacy: new Naviamp Connect section (accounts and chosen settings go directly to the user's own
+  device over an encrypted local connection; optional Android camera permission only while the QR
+  scanner is open, decoded on device, no images kept); data-sharing sentence; Last updated
+  December 6, 2026 (bump if publication is later).
+
+Validation: all 13 download detection cases pass. A static check of 329 local links/assets across
+all 12 site pages, including fragment targets and duplicate IDs, found no errors; `git diff
+--check` is clean. The Connect page was rendered locally and its six cards lay out evenly. The new
+`releases/tag/v2.13.0` link returns 404 until the release is published. No new screenshots are
+claimed; existing screenshots keep their documented provenance.

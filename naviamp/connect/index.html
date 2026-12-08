@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Control another Naviamp player, manage its queue, and move listening between paired Android and desktop devices. Currently in beta.">
+    <meta name="description" content="Link Naviamp on your phone, computer and TV with one code or QR code, sign them in with your accounts, and play or continue on any of them. Currently in beta.">
     <meta name="theme-color" content="#fafaf7">
     <meta property="og:title" content="Naviamp Connect — Naviamp">
-    <meta property="og:description" content="Control another Naviamp player, manage its queue, and move listening between paired Android and desktop devices. Currently in beta.">
+    <meta property="og:description" content="Link Naviamp on your phone, computer and TV with one code or QR code, sign them in with your accounts, and play or continue on any of them. Currently in beta.">
     <meta property="og:image" content="https://goosepod.com/assets/naviamp/social-preview.jpg">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://goosepod.com/naviamp/connect/">
@@ -35,9 +35,9 @@
         <div class="container detail-split">
           <div class="reading-copy">
             <h2>Your phone in your hand.<br>Your music on the other player.</h2>
-            <p>Put Naviamp on your computer or Android TV, then use another Naviamp device to browse your collection, choose a track, and control the queue.</p>
+            <p>Link your phone, computer and Android TV with one six-digit code or QR code. Browse on the device in your hand, play on another one, and move what you’re listening to between them.</p>
             <p>The playback device streams directly from your music server. Your controller sends commands and follows what’s playing, so the music can keep going when you stop controlling it.</p>
-            <p class="requirement">Naviamp Connect is a beta for Android and desktop. Android TV receives playback; phones and desktops can control or receive it. iOS Connect is not included in the current preview.</p>
+            <p class="requirement">Naviamp Connect is a beta for Android, Android TV and desktop, and every device needs Naviamp 2.13 or later. QR scanning is available on Android. Connect is not included on iPhone, iPad or Apple TV.</p>
           </div>
           <div class="connect-diagram" role="img" aria-label="Your phone or desktop sends playback commands to a paired Naviamp player. The music streams from your music server directly to the playback device.">
             <div class="device-card"><span aria-hidden="true">▯</span><strong>Your phone or desktop</strong><small>Browse · choose · control</small></div>
@@ -64,20 +64,20 @@
               <p>Select queued tracks, use Play Next, reorder or remove items, and start music through the familiar browsing interface.</p>
             </article>
             <article>
-              <h3>Move the queue</h3>
-              <p>Transfer a listening session between compatible sources on paired devices, with the queue and playback position carried across.</p>
+              <h3>Play on or continue on</h3>
+              <p>Your devices show Available, Playing, Paused or Offline. Pick one from Play on, next to Cast, or use Continue on to move the queue and playback position to it.</p>
             </article>
             <article>
-              <h3>Pair once</h3>
-              <p>Use the pairing code and approval flow. Trusted devices can reconnect without starting the pairing process again.</p>
+              <h3>Connect once</h3>
+              <p>Type the six-digit code or scan the QR code that the other device shows. Showing the code is the approval, trusted devices reconnect by themselves, and Forget works from either side.</p>
             </article>
             <article>
-              <h3>Leave the player playing</h3>
-              <p>Stop controlling a device without forgetting it. The playback device owns its stream and queue.</p>
+              <h3>Sign in with everything</h3>
+              <p>Send all your saved accounts, including passwords, API keys and Aurral companions, and your settings if you choose, to a newly connected device in either direction.</p>
             </article>
             <article>
               <h3>Find it across a Tailnet</h3>
-              <p>Enter a reachable host and port when local discovery cannot cross your network. The normal pairing and identity checks still apply.</p>
+              <p>Enter a reachable address and port when local discovery cannot cross your network. Connect listens on TCP port 42430 by default.</p>
             </article>
           </div>
         </div>
@@ -90,16 +90,16 @@
           </div>
           <ol class="setup-steps">
             <li>
-              <h3>Open both players</h3>
-              <p>Use compatible Naviamp versions on reachable Android or desktop devices. Connect the playback device to the music source it will play.</p>
+              <h3>Show a code</h3>
+              <p>Update both devices to Naviamp 2.13 or later. On the device you want to add, open Settings → Devices → Let another device connect to show its code and QR code.</p>
             </li>
             <li>
-              <h3>Pair in Controllers</h3>
-              <p>Open Settings → Controllers, find the other device, and follow the pairing-code and approval steps.</p>
+              <h3>Connect from the other device</h3>
+              <p>On the device you already use, open Settings → Devices → Connect a device and type the code, or scan the QR code on Android. Then choose whether to sign the new device in with your accounts and settings.</p>
             </li>
             <li>
               <h3>Choose where to listen</h3>
-              <p>Select the paired player and start music. Its own Naviamp instance handles playback while you control the session.</p>
+              <p>Pick the device from Play on and start music, or use Continue on to move what’s playing. Its own Naviamp instance handles playback while you control the session.</p>
             </li>
           </ol>
           <p><a href="https://github.com/goosepod/naviamp/blob/main/docs/connect-manual-tailnet.md">Read manual-address and Tailnet setup →</a></p>
@@ -109,10 +109,10 @@
       <section class="section">
         <div class="container reading-copy">
           <h2>What needs to be reachable?</h2>
-          <p>The controller must be able to reach the playback device, and the playback device must be able to reach the music server. Automatic discovery works on the local network; a routed network may need manual pairing and suitable network permissions.</p>
-          <p>Queue handoff needs a compatible music source on the receiving device. Pairing can also offer an existing connection to help set up another player, with the required approval.</p>
-          <p>Connect has no hosted internet relay and needs no separate Naviamp account. Google Cast is a separate output option for compatible receivers. Connect remains beta while broader device and recovery testing continues.</p>
-          <p><a href="https://github.com/goosepod/naviamp/releases/tag/v2.6.0">Connect launch and compatibility notes</a> · <a href="https://github.com/goosepod/naviamp/releases/tag/v2.8.0">Manual Tailnet pairing release</a></p>
+          <p>The controller must be able to reach the playback device, and the playback device must be able to reach the music server. Automatic discovery works on the local network. On a routed network, choose Can’t connect? on the device you are adding to see its address and port, then enter them under Connect a device → Can’t find it? → Address and port, and allow TCP port 42430 through firewalls.</p>
+          <p>Continue on needs a compatible music source on the receiving device; signing it in with your accounts gives it one. A device reached only by address shows no live status, and Forget on it is local only.</p>
+          <p>Connect has no hosted internet relay and needs no separate Naviamp account. Accounts and settings travel directly between your devices over an encrypted local connection. Google Cast is a separate output option for compatible receivers. Connect remains beta while broader device and recovery testing continues.</p>
+          <p><a href="https://github.com/goosepod/naviamp/releases/tag/v2.13.0">Naviamp 2.13 Connect release notes</a></p>
         </div>
       </section>
 
