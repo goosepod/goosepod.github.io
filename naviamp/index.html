@@ -364,7 +364,7 @@
             <article class="download-card" data-platform="android">
               <h3>Android</h3>
               <p class="download-description">Add Naviamp’s F-Droid repository for stable updates, download the APK from GitHub, or join the closed Google Play Alpha using the same Google account for the tester group and Play enrollment.</p>
-              <div class="download-actions"><a class="download-button" href="https://github.com/goosepod/naviamp/releases/latest">Get Android downloads on GitHub</a><a href="https://goosepod.com/naviamp-fdroid/fdroid/repo/">Add Naviamp to F-Droid</a><a href="https://github.com/goosepod/naviamp#android-alpha-on-google-play">Google Play Alpha instructions</a></div>
+              <div class="download-actions"><a class="download-button" href="https://github.com/goosepod/naviamp/releases/latest">Get Android downloads on GitHub</a><a href="https://goosepod.com/naviamp-fdroid/fdroid/repo/">Add Naviamp to F-Droid</a><a href="https://github.com/goosepod/naviamp#android-alpha-on-google-play">Google Play Alpha instructions</a><a href="#android-auto">Android Auto setup for F-Droid and APKs</a></div>
             </article>
             <article class="download-card" data-platform="ios">
               <h3>iPhone / iPad beta</h3>
@@ -416,6 +416,17 @@
             <details>
               <summary>How do I install and update Naviamp?</summary>
               <p>Microsoft Store handles updates on Windows, and Mac App Store handles updates on macOS. The iPhone and iPad beta updates through TestFlight. For packages downloaded from GitHub, use the latest release and read its installation and upgrade notes. macOS and Windows standalone packages are unsigned and may show an operating-system warning. <a href="https://github.com/goosepod/naviamp/releases/latest">Current release and installation notes</a>.</p>
+            </details>
+            <details>
+              <summary>Why is Naviamp missing from Android Auto?</summary>
+              <p id="android-auto">Android Auto can hide apps installed from F-Droid, GitHub or other APK downloads. While parked, follow these steps on your phone. If you installed Naviamp from Google Play, skip to step 4.</p>
+              <ol>
+                <li>Search your phone’s <strong>Settings</strong> for <strong>Android Auto</strong> and open it.</li>
+                <li>Tap <strong>Version</strong> near the bottom, then tap <strong>Version and permission info</strong> 10 times. Tap <strong>OK</strong>.</li>
+                <li>Open <strong>⋮ → Developer settings</strong> and enable <strong>Unknown sources</strong>. This <a href="https://developer.android.com/training/cars/testing#unknown-sources">Android Auto setting</a> also allows other compatible apps from outside trusted stores.</li>
+                <li>In Android Auto settings, open <strong>Customize launcher</strong> and make sure <strong>Naviamp</strong> is checked.</li>
+                <li>Reconnect your phone. With playback stopped, look for Naviamp in the car’s Android Auto app launcher.</li>
+              </ol>
             </details>
             <details>
               <summary>Where can I get help or suggest something?</summary>
