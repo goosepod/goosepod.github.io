@@ -104,8 +104,7 @@
 
 /* Feature pages share the product's static layout and ordinary anchor navigation. */
 .feature-intro { padding-block: 68px 64px; }
-.feature-intro .eyebrow { margin-top: 36px; }
-.feature-intro h1 { font-size: clamp(2.8rem,5.5vw,4.8rem); line-height: 1.05; letter-spacing: -.05em; max-width: 1000px; margin: 18px 0 26px; }
+.feature-intro h1 { font-size: clamp(2.8rem,5.5vw,4.8rem); line-height: 1.05; letter-spacing: -.05em; max-width: 1000px; margin: 36px 0 26px; }
 .feature-intro .lead { font-size: 1.2rem; color: var(--muted); max-width: 760px; }
 .flagship { background: #eff2f7; }
 .flagship-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }

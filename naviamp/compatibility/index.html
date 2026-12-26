@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Naviamp is a modern music player for Navidrome, Subsonic and OpenSubsonic servers, Jellyfin, and Bandcamp.">
+  <meta name="description" content="Naviamp is a music player for Navidrome. It also supports Subsonic and OpenSubsonic servers, Jellyfin, and Bandcamp.">
   <meta name="theme-color" content="#fafaf7">
   <meta property="og:title" content="Naviamp compatibility — Formats and server features">
   <meta property="og:description" content="Browse, discover, queue, download, and play music from Navidrome, Subsonic, Jellyfin, and Bandcamp.">
@@ -22,11 +22,10 @@
 
 <main>
 <section class="container reference-intro"><a href="/naviamp/">← Back to Naviamp</a>
-<p class="eyebrow">Compatibility reference</p>
 
-<h1>Know what your setup can do.</h1>
+<h1>Compatibility</h1>
 
-<p>Direct audio format support and the server capabilities behind Naviamp’s features.</p>
+<p>Supported audio formats, and what each feature needs from your server.</p>
 
 <div class="inline-links"><a href="#audio-formats">Audio formats</a><a href="#server-features">Server features</a></div>
 </section>
@@ -74,9 +73,9 @@
 <section class="section" id="server-features">
 <div class="container">
 <div class="section-title">
-<h2>Naviamp + Navidrome support</h2>
+<h2>Server features</h2>
 
-<p>Core features and the server enhancements that unlock more.</p>
+<p>What Naviamp supports with Navidrome and other servers.</p>
 </div>
 
 <p class="table-note">Most app behavior is shared across every release platform. Server-backed features depend on the connected account's permissions and on the capabilities the server advertises; Naviamp removes controls that the active server cannot fulfill.</p>
@@ -85,7 +84,6 @@
           <table class="support-table feature-support-table">
             <thead><tr><th scope="col">Capability</th><th scope="col">Naviamp support</th><th scope="col">Navidrome or server requirement</th></tr></thead>
             <tbody>
-              <tr><th scope="row">Aurral discovery, recommendations, requests, and artist monitoring</th><td>Aurral connection or companion</td><td>Aurral 3.x and account permissions; requests are distinct from playable Library media</td></tr>
               <tr><th scope="row">Browse and search artists, albums, tracks, genres, favorites, recent music, and random picks</th><td>Yes</td><td>Standard Subsonic/OpenSubsonic library APIs</td></tr>
               <tr><th scope="row">Browse every credited artist and follow artist links from a track</th><td>Yes</td><td>Rich artist-credit metadata when supplied by the server</td></tr>
               <tr><th scope="row">Immersive artist pages with artist images and logos</th><td>Yes</td><td>Images supplied by the server, such as Jellyfin, or an artist MusicBrainz ID for fanart.tv</td></tr>
@@ -112,6 +110,7 @@
               <tr><th scope="row">Android Auto</th><td>Android only</td><td>Compatible car or head unit. <a href="/naviamp/#android-auto">Setup for F-Droid and direct APKs</a></td></tr>
               <tr><th scope="row">Apple CarPlay</th><td>iPhone only (beta)</td><td>iPhone app and a CarPlay-capable vehicle or head unit; search requires a supported iOS version</td></tr>
               <tr><th scope="row">Naviamp Connect: connect by code or QR code, sign in another device with your accounts and settings, see which devices are available, and Play on or Continue on a device</th><td>Android, Android TV, and desktop (beta); not iOS</td><td>Naviamp 2.13 or later on every device, on the same network or reachable by address; each playback device must reach the music server. QR scanning needs a camera on Android. No relay or Naviamp account</td></tr>
+              <tr><th scope="row">Aurral discovery, recommendations, requests, and artist monitoring</th><td>Aurral connection or companion</td><td>Aurral 3.x and account permissions; requests are distinct from playable Library media</td></tr>
               <tr><th scope="row">Podcasts, server chat, public shares, and jukebox control</th><td>Not currently supported</td><td>—</td></tr>
             </tbody>
           </table>
